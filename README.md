@@ -1,3 +1,7 @@
+![OSPO compliance](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/ndtp-ai-ontology-extension/ospo-compliance.svg) ![Days since last commit to develop branch](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/ndtp-ai-ontology-extension/develop-activity.svg) ![Last checked](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/ndtp-ai-ontology-extension/last-checked.svg)
+
+[![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/new_code?id=National-Digital-Twin_ndtp-ai-ontology-extension)
+
 # AI Ontology Extension Generator
 
 **Repository:** `ndtp-ai-ontology-extension`  
